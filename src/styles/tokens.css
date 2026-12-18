@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg: #070b0f;
+  --bg-raised: #0b1218;
+  --surface: #0d171e;
+  --surface-2: #101e26;
+  --text: #f2f7f8;
+  --muted: #9aaeb5;
+  --dim: #637780;
+  --line: rgba(151, 205, 216, .14);
+  --line-strong: rgba(141, 239, 255, .28);
+  --cyan: #00d9f5;
+  --cyan-soft: #8defff;
+  --blue: #398bb3;
+  --font-display: "Sora", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "Geist Mono", monospace;
+  --page-width: 1200px;
+  --gutter: clamp(22px, 5.6vw, 88px);
+  --ease: cubic-bezier(.22, .72, .22, 1);
+}
+
+@theme {
+  --color-graphite: #070b0f;
+  --color-cyan: #00d9f5;
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Sora", sans-serif;
+}
